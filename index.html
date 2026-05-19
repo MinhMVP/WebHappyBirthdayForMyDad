@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Happy Birthday Bố — Nguyễn Bá Tùng 🏮</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400;1,600&family=Jost:wght@200;300;400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ══════════════════════════ LOADING SCREEN ══════════════════════════ -->
+  <div id="loader">
+    <canvas id="loader-canvas"></canvas>
+    <div class="loader-inner">
+      <div class="loader-lanterns">
+        <span>🏮</span><span>🏮</span><span>🏮</span>
+      </div>
+      <div class="loader-name">Nguyễn Bá Tùng</div>
+      <div class="loader-date">24 · 05 · 1974</div>
+      <div class="loader-bar-wrap">
+        <div class="loader-bar"><div class="loader-fill"></div></div>
+      </div>
+      <div class="loader-tagline">Đang chuẩn bị món quà đặc biệt...</div>
+    </div>
+  </div>
+
+  <!-- ══════════════════════════ CURSOR ══════════════════════════ -->
+  <div id="cursor-glow"></div>
+  <div id="cursor-dot"></div>
+
+  <!-- ══════════════════════════ PARTICLES ══════════════════════════ -->
+  <canvas id="particles-canvas"></canvas>
+
+  <!-- ══════════════════════════ HERO ══════════════════════════ -->
+  <section id="hero">
+    <div class="hero-bg-gradient"></div>
+
+    <!-- Decorative corner ornaments -->
+    <div class="ornament tl"></div>
+    <div class="ornament tr"></div>
+    <div class="ornament bl"></div>
+    <div class="ornament br"></div>
+
+    <div class="hero-layout">
+      <!-- Left text column -->
+      <div class="hero-text-col">
+        <div class="hero-eyebrow" data-reveal="fade-right">
+          <span class="eyebrow-line"></span>
+          <span>Sinh Nhật Lần Thứ 52</span>
+        </div>
+        <h1 class="hero-title" data-reveal="fade-right" data-delay="200">
+          <em>Happy</em><br>
+          <em>Birthday</em><br>
+          <span class="title-bold">Bố Yêu</span>
+        </h1>
+        <p class="hero-date" data-reveal="fade-right" data-delay="400">24 · 05 · 1974 — 24 · 05 · 2026</p>
+        <p class="hero-subtitle" data-reveal="fade-right" data-delay="500">
+          Một đời yêu thương, hy sinh<br>và sức mạnh vô bờ bến
+        </p>
+        <div class="hero-divider" data-reveal="fade-right" data-delay="600"></div>
+        <div class="hero-name-badge" data-reveal="fade-right" data-delay="700">
+          Nguyễn Bá Tùng
+        </div>
+      </div>
+
+      <!-- Right image column -->
+      <div class="hero-image-col" data-reveal="fade-left" data-delay="300">
+        <div class="image-frame">
+          <div class="frame-ornament-top"></div>
+          <div class="frame-ornament-bottom"></div>
+          <div class="image-glow-ring"></div>
+          <div class="image-wrapper">
+            <img
+              src="family-photo.jpg"
+              alt="Gia đình hạnh phúc dưới ánh đèn lồng"
+              id="hero-img"
+              onerror="this.parentElement.parentElement.classList.add('img-fallback')"
+            >
+            <div class="image-shimmer"></div>
+          </div>
+          <div class="frame-corner fc-tl"></div>
+          <div class="frame-corner fc-tr"></div>
+          <div class="frame-corner fc-bl"></div>
+          <div class="frame-corner fc-br"></div>
+          <div class="image-caption">
+            <span>🏮</span> Dưới Ánh Đèn Lồng <span>🏮</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="scroll-prompt" data-reveal="fade-up" data-delay="900">
+      <span>Cuộn xuống</span>
+      <div class="scroll-arrow">
+        <svg width="20" height="30" viewBox="0 0 20 30"><path d="M10 0 L10 25 M3 18 L10 25 L17 18" stroke="currentColor" stroke-width="1.5" fill="none"/></svg>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════════════════ MESSAGE SECTION ══════════════════════════ -->
+  <section id="message" class="section">
+    <div class="section-bg-ornament left"></div>
+    <div class="section-bg-ornament right"></div>
+
+    <div class="container">
+      <div class="section-label" data-reveal="fade-up">✦ Từ Nguyen Anh Minh ✦</div>
+      <h2 class="section-title" data-reveal="fade-up" data-delay="100">
+        Lời Từ Trái Tim
+      </h2>
+      <div class="gold-rule" data-reveal="scale-x" data-delay="200"></div>
+
+      <div class="message-body">
+        <p class="msg-line" data-reveal="fade-up" data-delay="100">
+          <em>Bố ơi,</em> con không biết bắt đầu từ đâu khi muốn nói về bố —
+        </p>
+        <p class="msg-line" data-reveal="fade-up" data-delay="150">
+          vì những gì bố đã làm cho gia đình lớn hơn bất kỳ ngôn từ nào có thể diễn đạt được.
+        </p>
+        <p class="msg-line" data-reveal="fade-up" data-delay="200">
+          Cảm ơn bố vì đã <span class="glow-text">hy sinh cả cuộc đời</span> để bảo vệ và yêu thương gia đình.
+        </p>
+        <p class="msg-line" data-reveal="fade-up" data-delay="250">
+          Mỗi bước con và chị Quỳnh đi trên con đường này, đều có bóng dáng bố đứng sau,
+        </p>
+        <p class="msg-line" data-reveal="fade-up" data-delay="300">
+          vững chắc như núi, <span class="glow-text">ấm áp như ánh lửa đỏ của những chiếc đèn lồng.</span>
+        </p>
+        <p class="msg-line highlight" data-reveal="fade-up" data-delay="350">
+          Hôm nay bố tròn <span class="age-num">52</span> tuổi —
+        </p>
+        <p class="msg-line" data-reveal="fade-up" data-delay="400">
+          con và chị Quỳnh chỉ mong bố luôn khỏe mạnh, bình an và ngập tràn hạnh phúc,
+        </p>
+        <p class="msg-line" data-reveal="fade-up" data-delay="450">
+          để gia đình mình mãi mãi có <span class="glow-text">chỗ để về, người để thương.</span>
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════════════════ GALLERY ══════════════════════════ -->
+  <section id="gallery" class="section">
+    <div class="container">
+      <div class="section-label" data-reveal="fade-up">✦ Ký Ức ✦</div>
+      <h2 class="section-title" data-reveal="fade-up" data-delay="100">Khoảnh Khắc Trân Quý</h2>
+      <div class="gold-rule" data-reveal="scale-x" data-delay="200"></div>
+
+      <div class="gallery-grid">
+        <div class="gallery-card card-large" data-reveal="fade-up" data-delay="100">
+          <div class="gc-inner">
+            <img src="family-photo.jpg" alt="Gia đình hạnh phúc">
+            <div class="gc-overlay">
+              <div class="gc-text">
+                <span class="gc-title">Dưới Ánh Đèn Lồng Đỏ</span>
+                <span class="gc-sub">Khoảnh khắc gia đình mãi mãi</span>
+              </div>
+            </div>
+            <div class="gc-border-glow"></div>
+          </div>
+        </div>
+
+        <div class="gallery-side-col">
+          <div class="gallery-card card-sm" data-reveal="fade-up" data-delay="200">
+            <div class="gc-inner">
+              <img src="family-photo1.jpg" alt="Tình yêu gia đình" style="object-position: top;">
+              <div class="gc-overlay">
+                <div class="gc-text">
+                  <span class="gc-title">Tình Yêu Bền Vững</span>
+                  <span class="gc-sub">🏮 Ánh sáng yêu thương</span>
+                </div>
+              </div>
+              <div class="gc-border-glow"></div>
+            </div>
+          </div>
+
+          <div class="gallery-card card-sm" data-reveal="fade-up" data-delay="300">
+            <div class="gc-inner">
+              <img src="family-photo2.jpg" alt="Hạnh phúc gia đình" style="object-position: bottom;">
+              <div class="gc-overlay">
+                <div class="gc-text">
+                  <span class="gc-title">Hạnh Phúc Bình Yên</span>
+                  <span class="gc-sub">❤️ Trọn vẹn yêu thương</span>
+                </div>
+              </div>
+              <div class="gc-border-glow"></div>
+            </div>
+          </div>
+
+          <div class="gallery-quote-card glass" data-reveal="fade-up" data-delay="400">
+            <div class="quote-mark">"</div>
+            <p>Gia đình là nơi cuộc sống bắt đầu và tình yêu không bao giờ kết thúc.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════════════════ TIMELINE ══════════════════════════ -->
+  <section id="timeline" class="section">
+    <div class="container">
+      <div class="section-label" data-reveal="fade-up">✦ Hành Trình ✦</div>
+      <h2 class="section-title" data-reveal="fade-up" data-delay="100">Cuộc Đời Bố</h2>
+      <div class="gold-rule" data-reveal="scale-x" data-delay="200"></div>
+
+      <div class="timeline">
+        <div class="tl-spine"></div>
+
+        <div class="tl-item tl-left" data-reveal="tl-left">
+          <div class="tl-dot"><span>🌅</span></div>
+          <div class="tl-card glass">
+            <div class="tl-year">1974</div>
+            <div class="tl-heading">Chào Đời</div>
+            <p>Ngày 24 tháng 5 năm 1974, một người con ưu tú chào đời tại mảnh đất quê hương, mang theo những điều kỳ diệu mà cuộc sống ban tặng.</p>
+          </div>
+        </div>
+
+        <div class="tl-item tl-right" data-reveal="tl-right">
+          <div class="tl-dot"><span>💪</span></div>
+          <div class="tl-card glass">
+            <div class="tl-year">Tuổi Trẻ</div>
+            <div class="tl-heading">Xây Dựng Cuộc Sống</div>
+            <p>Bằng đôi bàn tay cần cù và trái tim kiên cường, bố vượt qua muôn vàn thử thách để tạo dựng nền tảng vững chắc cho tương lai.</p>
+          </div>
+        </div>
+
+        <div class="tl-item tl-left" data-reveal="tl-left">
+          <div class="tl-dot"><span>💍</span></div>
+          <div class="tl-card glass">
+            <div class="tl-year">Hôn Nhân</div>
+            <div class="tl-heading">Tình Yêu Trọn Vẹn</div>
+            <p>Bố tìm thấy người bạn đời là mẹ Lê Thị Lý — cùng nhau viết nên câu chuyện tình yêu ngọt ngào, vun đắp mái ấm gia đình bằng tình yêu thương chân thành.</p>
+          </div>
+        </div>
+
+        <div class="tl-item tl-right" data-reveal="tl-right">
+          <div class="tl-dot"><span>👶</span></div>
+          <div class="tl-card glass">
+            <div class="tl-year">Gia Đình</div>
+            <div class="tl-heading">Người Cha Vĩ Đại</div>
+            <p>Từng ngày trôi qua, bố sống vì gia đình — dạy con biết yêu thương, trân trọng từng khoảnh khắc và luôn hướng đến điều tốt đẹp nhất.</p>
+          </div>
+        </div>
+
+        <div class="tl-item tl-left" data-reveal="tl-left">
+          <div class="tl-dot"><span>🏮</span></div>
+          <div class="tl-card glass tl-highlight">
+            <div class="tl-year">2026</div>
+            <div class="tl-heading">52 Tuổi Rực Rỡ</div>
+            <p>Hôm nay sinh nhật bố, tuy con và chị không thể về sum họp được nhưng tụi con luôn bố mạnh khỏe và luôn tươi cười bố nhé. Cảm ơn bố đã là điểm tựa, ánh sáng và tình yêu vô tận của chúng con.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════════════════ FINAL WISH ══════════════════════════ -->
+  <section id="final-wish" class="section">
+    <div class="wish-bg-overlay"></div>
+    <div class="wish-lanterns-bg" aria-hidden="true">
+      <span>🏮</span><span>🏮</span><span>🏮</span><span>🏮</span><span>🏮</span>
+      <span>🏮</span><span>🏮</span><span>🏮</span><span>🏮</span><span>🏮</span>
+    </div>
+
+    <div class="container wish-container">
+      <div class="wish-eyebrow" data-reveal="fade-up">✦ Với Tất Cả Tình Yêu Thương ✦</div>
+
+      <h2 class="wish-title" data-reveal="fade-up" data-delay="150">
+        Chúc Bố Luôn
+        <em class="wish-accent">Mạnh Khỏe,</em>
+        Hạnh Phúc
+        <em class="wish-accent">&amp; Bình An</em>
+      </h2>
+
+      <p class="wish-body" data-reveal="fade-up" data-delay="300">
+        Mãi là điểm tựa vững chắc và ngọn lửa ấm áp nhất của gia đình chúng con.<br>
+        Bố là tất cả của chúng con — hôm nay, ngày mai và mãi mãi về sau.
+      </p>
+
+      <!-- Pulsing Heart -->
+      <div class="heart-wrap" data-reveal="fade-up" data-delay="450">
+        <div class="heart-pulse">❤️</div>
+        <div class="heart-ring r1"></div>
+        <div class="heart-ring r2"></div>
+        <div class="heart-ring r3"></div>
+      </div>
+
+      <!-- Signature -->
+      <div class="signature-block" data-reveal="fade-up" data-delay="600">
+        <div class="sig-from">Con yêu bố</div>
+        <div class="sig-swash">— Mãi mãi &amp; Trọn Đời —</div>
+        <div class="sig-rule"></div>
+        <div class="sig-date">24 · 05 · 2026 · Happy 52nd Birthday 🏮</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════════════════ FOOTER ══════════════════════════ -->
+  <footer id="footer">
+    <p>Made with <span class="footer-heart">Nguyen Anh Minh</span> for <strong>Nguyễn Bá Tùng</strong> · Sinh nhật lần thứ 52</p>
+    <p class="footer-small">24 · 05 · 1974 — 24 · 05 · 2026</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
